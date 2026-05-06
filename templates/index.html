@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Resume Analyzer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>AI Resume Analyzer</h1>
+
+    <p class="subtitle">
+        Intelligent resume analysis system using Flask and frontend integration.
+    </p>
+
+    <textarea
+        id="resumeInput"
+        placeholder="Paste complete resume here..."
+    ></textarea>
+
+    <button onclick="analyzeResume()">
+        Analyze Resume
+    </button>
+
+    <div id="result"></div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
